@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    /* Basic Options */
+    "target": "es2020", 
+    "module": "commonjs", // Use CommonJS modules for compatibility
+    "esModuleInterop": true, // Recommended for CommonJS/ESM interop
+    "forceConsistentCasingInFileNames": true,
+    "strict": true,
+    "skipLibCheck": true,
+    "outDir": "./dist" // Output directory for compiled JavaScript
+  },
+  "include": ["**/*.ts"]
+}
